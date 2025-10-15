@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">FunViews</string>
+    <string name="title_activity_map">Map</string>
+    <string name="title_activity_maps">Map</string>
+    <string name="title_activity_user_location">UserLocation</string>
+    <string name="title_activity_explore">Map</string>
+    <string name="title_activity_review_detail">ReviewDetail</string>
+</resources>
